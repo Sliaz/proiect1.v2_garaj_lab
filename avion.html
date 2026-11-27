@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Garaj Retro - Rezervare Zboruri</title>
+    <link rel="icon" type="image/png" href="141883.png" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="avion.css" />
+    <script src="avion.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav-bar">
+        <a href="index.html" class="logo">GARAGE // HUB</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Acasă</a></li>
+          <li><a href="terminal.html">Terminal</a></li>
+          <li><a href="radio.html">Radio</a></li>
+          <li><a href="cafea.html">Cafea</a></li>
+          <li><a href="masina.html">Mașină</a></li>
+          <li><a href="avion.html" class="active">Avion</a></li>
+          <li class="dropdown">
+            <a href="#" class="drop-btn">Opțiuni ▼</a>
+            <ul class="dropdown-content">
+              <li><a href="#">Setări Sistem</a></li>
+              <li><a href="#">Despre Proiect</a></li>
+              <li><a href="#">Manual Utilizare</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="continut continut-lat">
+      <section class="titlu-sectiune">
+        <h1>REZERVARE ZBORURI // GLOBAL COFFEE HUB</h1>
+        <p>Caută un zbor, completează datele pasagerului și cumpără biletul.</p>
+      </section>
+
+      <div class="avion-grid">
+        <section class="panou">
+          <h2>CĂUTARE ZBORURI</h2>
+          <form id="form-cautare" action="#" method="get">
+            <div class="grup-select">
+              <label for="plecare">Oraș plecare:</label>
+              <select id="plecare" name="plecare">
+                <option value="">Se încarcă...</option>
+              </select>
+            </div>
+            <div class="grup-select">
+              <label for="sosire">Oraș sosire:</label>
+              <select id="sosire" name="sosire">
+                <option value="">Se încarcă...</option>
+              </select>
+            </div>
+            <div class="grup-select">
+              <label for="data-zbor">Data zborului:</label>
+              <input type="date" id="data-zbor" name="data" />
+            </div>
+            <p id="mesaj-cautare" class="mesaj-eroare"></p>
+            <button type="submit" id="btn-cauta" class="btn-comanda">
+              CAUTĂ ZBORURI
+            </button>
+          </form>
+        </section>
+
+        <section class="panou">
+          <h2 id="titlu-rezultate">REZULTATE</h2>
+          <div id="rezultate" class="lista-zboruri">
+            <p class="mesaj-gol">
+              Alege orașele și data, apoi apasă pe Caută zboruri.
+            </p>
+          </div>
+        </section>
+      </div>
+
+      <section id="sectiune-pasager" class="panou ascuns">
+        <h2>DATE PASAGER</h2>
+        <p id="rezumat-zbor" class="rezumat-zbor"></p>
+        <form id="form-pasager" action="#" method="get" novalidate>
+          <div class="grup-select">
+            <label for="nume">Nume complet:</label>
+            <input
+              type="text"
+              id="nume"
+              name="nume"
+              placeholder="Ion Popescu"
+              autocomplete="off"
+            />
+            <span id="eroare-nume" class="eroare-camp"></span>
+          </div>
+          <div class="grup-select">
+            <label for="email">Email:</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="ion@exemplu.ro"
+              autocomplete="off"
+            />
+            <span id="eroare-email" class="eroare-camp"></span>
+          </div>
+          <div class="grup-select">
+            <label for="telefon">Telefon:</label>
+            <input
+              type="tel"
+              id="telefon"
+              name="telefon"
+              placeholder="0712345678"
+              autocomplete="off"
+            />
+            <span id="eroare-telefon" class="eroare-camp"></span>
+          </div>
+          <div class="grup-select">
+            <label for="observatii">Observații (opțional):</label>
+            <textarea
+              id="observatii"
+              name="observatii"
+              rows="3"
+              maxlength="200"
+            ></textarea>
+            <span id="eroare-observatii" class="eroare-camp"></span>
+          </div>
+          <button type="submit" class="btn-comanda">CUMPĂRĂ BILETUL</button>
+        </form>
+      </section>
+
+      <section class="panou">
+        <h2>BILETELE MELE <span id="contor-bilete"></span></h2>
+        <p id="mesaj-bilet" class="mesaj-form"></p>
+        <div id="lista-bilete" class="lista-bilete"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; Made by Patrasescu Alexandru</p>
+      <p><a href="index.html">← Înapoi la Harta Garajului</a></p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,271 @@
+.avion-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.ascuns {
+  display: none;
+}
+
+.panou {
+  background: #121212;
+  border: 1px solid var(--linie);
+  border-radius: 8px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.panou h2 {
+  color: var(--verde);
+  font-size: 15px;
+  letter-spacing: 2px;
+  margin: 0 0 15px 0;
+}
+
+.grup-select {
+  margin-bottom: 18px;
+}
+
+.grup-select label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: var(--verde);
+  font-weight: bold;
+}
+
+.grup-select select,
+.grup-select input,
+.grup-select textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px;
+  background: #1a1a1a;
+  color: #ffffff;
+  border: 1px solid #333333;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.grup-select textarea {
+  resize: vertical;
+}
+
+.eroare-camp {
+  display: block;
+  color: #ff6b6b;
+  font-size: 12px;
+  min-height: 16px;
+  margin-top: 5px;
+}
+
+.mesaj-eroare {
+  color: #ff6b6b;
+  font-size: 13px;
+  min-height: 18px;
+  margin: 0 0 10px 0;
+}
+
+.mesaj-form {
+  color: var(--verde);
+  font-size: 13px;
+  min-height: 18px;
+  margin: 0 0 10px 0;
+}
+
+.mesaj-gol {
+  color: #888888;
+  font-size: 13px;
+  margin: 0;
+}
+
+.btn-comanda {
+  width: 100%;
+  padding: 14px;
+  background-color: var(--verde);
+  color: #000000;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 15px;
+  letter-spacing: 1px;
+  transition:
+    background-color 0.4s ease,
+    transform 0.2s ease,
+    box-shadow 0.3s ease;
+}
+
+.btn-comanda:hover {
+  background-color: #00cc88;
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(0, 255, 170, 0.5);
+}
+
+.btn-comanda:disabled {
+  background-color: #444444;
+  color: #888888;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.lista-zboruri,
+.lista-bilete {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.card-zbor {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 15px;
+  background: #161616;
+  border: 1px solid var(--linie);
+  border-radius: 6px;
+  padding: 14px;
+  transition:
+    border-color 0.3s ease,
+    background-color 0.3s ease,
+    transform 0.2s ease;
+}
+
+.card-hover {
+  border-color: var(--verde);
+  background-color: #1d1d1d;
+  transform: translateX(3px);
+}
+
+.selectat {
+  border-color: var(--verde);
+  box-shadow: 0 0 12px rgba(0, 255, 170, 0.35);
+}
+
+.info-zbor {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+  color: #dcdcdc;
+}
+
+.info-zbor small {
+  color: #888888;
+  font-size: 12px;
+}
+
+.pret {
+  color: var(--verde);
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.btn-alege,
+.btn-anuleaza {
+  background: transparent;
+  color: var(--verde);
+  border: 1px solid var(--verde);
+  border-radius: 4px;
+  padding: 8px 12px;
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-alege:hover {
+  background: var(--verde);
+  color: #000000;
+}
+
+.btn-anuleaza {
+  color: #ff6b6b;
+  border-color: #ff6b6b;
+}
+
+.btn-anuleaza:hover {
+  background: #ff6b6b;
+  color: #000000;
+}
+
+.rezumat-zbor {
+  color: #88ccaa;
+  font-size: 14px;
+  margin: 0 0 20px 0;
+}
+
+.card-bilet {
+  background: #161616;
+  border: 1px solid var(--linie);
+  border-left: 4px solid var(--verde);
+  border-radius: 6px;
+  padding: 14px;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.card-bilet:hover {
+  border-color: var(--verde);
+}
+
+.antet-bilet {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.info-bilet {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+  color: #dcdcdc;
+}
+
+.info-bilet small {
+  color: #888888;
+  font-size: 12px;
+}
+
+.detalii-bilet {
+  display: none;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--verde);
+  font-size: 13px;
+  color: #88ccaa;
+}
+
+.detalii-bilet p {
+  margin: 4px 0;
+}
+
+.deschis .detalii-bilet {
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .avion-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .panou {
+    padding: 18px;
+  }
+
+  .card-zbor {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}

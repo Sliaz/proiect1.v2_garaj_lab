@@ -7,6 +7,7 @@
     <link rel="icon" type="image/png" href="141883.png" />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="cafea.css" />
+    <script src="cafea.js" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -17,6 +18,8 @@
           <li><a href="terminal.html">Terminal</a></li>
           <li><a href="radio.html">Radio</a></li>
           <li><a href="cafea.html" class="active">Cafea</a></li>
+          <li><a href="masina.html">Mașină</a></li>
+          <li><a href="avion.html">Avion</a></li>
           <li class="dropdown">
             <a href="#" class="drop-btn">Opțiuni ▼</a>
             <ul class="dropdown-content">
@@ -37,7 +40,7 @@
 
       <div class="cafea-grid-container">
         <div class="coloana-formular">
-          <form action="#" method="get">
+          <form id="form-cafea" action="#" method="get">
             <fieldset class="grup-optiune">
               <legend>1. Tip Băutură</legend>
               <div class="optiuni-grid">
@@ -101,15 +104,82 @@
               </select>
             </div>
 
-            <button type="submit" class="btn-comanda">PREPARĂ BĂUTURA</button>
+            <div class="grup-select">
+              <label for="cantitate">5. Cantitate (pahare):</label>
+              <input
+                type="number"
+                id="cantitate"
+                name="cantitate"
+                min="1"
+                max="5"
+                value="1"
+              />
+            </div>
+
+            <div class="grup-select">
+              <label for="temperatura"
+                >6. Temperatură apă:
+                <span id="val-temperatura">92</span> °C</label
+              >
+              <input
+                type="range"
+                id="temperatura"
+                name="temperatura"
+                min="70"
+                max="100"
+                value="92"
+              />
+            </div>
+
+            <div class="grup-select">
+              <label for="zahar"
+                >7. Zahăr: <span id="val-zahar">0</span> lingurițe</label
+              >
+              <input
+                type="range"
+                id="zahar"
+                name="zahar"
+                min="0"
+                max="5"
+                value="0"
+              />
+            </div>
+
+            <fieldset class="grup-optiune">
+              <legend>8. Extra</legend>
+              <div class="optiuni-grid">
+                <label
+                  ><input
+                    type="checkbox"
+                    id="extra-shot"
+                    name="extra"
+                    value="shot"
+                  />
+                  Extra shot</label
+                >
+              </div>
+            </fieldset>
+
+            <p id="mesaj-form" class="mesaj-eroare"></p>
+
+            <button type="submit" id="btn-prepara" class="btn-comanda">
+              PREPARĂ BĂUTURA
+            </button>
+            <button
+              type="button"
+              id="btn-aleator"
+              class="btn-comanda btn-secundar"
+            >
+              COMANDĂ ALEATOARE
+            </button>
           </form>
         </div>
 
         <aside class="coloana-ecran">
           <div class="ecran-terminal">
             <div class="status-lumina"></div>
-            <h2>SYSTEM READY</h2>
-            <pre class="ascii-coffee">
+            <h2 id="titlu-ecran">SYSTEM READY</h2>
+            <pre id="ascii-cafea" class="ascii-coffee">
    (  )   (   )
     ) (    ) (
   _____________
@@ -119,7 +189,13 @@
      `-----`
 </pre
             >
-            <p class="text-status">Așteptare comandă operator...</p>
+            <p id="text-status" class="text-status">
+              Așteptare comandă operator...
+            </p>
+            <div class="bara-progres">
+              <div id="bara-umplere" class="bara-umplere"></div>
+            </div>
+            <p id="procent" class="text-procent"></p>
             <div class="detalii-sistem">
               <p>STARE: ONLINE</p>
               <p>PRESIUNE: 9 BAR</p>

@@ -196,3 +196,127 @@
     padding: 20px;
   }
 }
+
+.grup-select input[type="number"] {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px;
+  background: #1a1a1a;
+  color: #ffffff;
+  border: 1px solid #333333;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.grup-select input[type="range"] {
+  width: 100%;
+  accent-color: var(--verde);
+}
+
+.grup-optiune {
+  transition: border-color 0.3s ease;
+}
+
+.btn-secundar {
+  background-color: transparent;
+  color: var(--verde);
+  border: 1px solid var(--verde);
+}
+
+.btn-comanda:disabled {
+  background-color: #444444;
+  color: #888888;
+  border-color: #444444;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.mesaj-eroare {
+  color: #ff6b6b;
+  font-size: 13px;
+  min-height: 18px;
+  margin: 0 0 10px 0;
+}
+
+.ecran-terminal {
+  transition:
+    border-color 0.5s ease,
+    box-shadow 0.5s ease;
+}
+
+.bara-progres {
+  display: none;
+  height: 14px;
+  border: 1px solid var(--verde);
+  border-radius: 7px;
+  overflow: hidden;
+  margin: 15px 0 6px 0;
+  background-color: #020805;
+}
+
+.bara-umplere {
+  height: 100%;
+  width: 0;
+  background-color: var(--verde);
+  transition: background-color 0.4s ease;
+}
+
+.text-procent {
+  display: none;
+  color: var(--verde);
+  font-size: 12px;
+  margin: 0;
+}
+
+.ecran-terminal.lucreaza .bara-progres,
+.ecran-terminal.lucreaza .text-procent {
+  display: block;
+}
+
+.ecran-terminal.lucreaza .status-lumina {
+  animation-duration: 0.4s;
+}
+
+.ecran-terminal.pas-macinare {
+  border-color: #ffaa00;
+}
+
+.ecran-terminal.pas-macinare .bara-umplere {
+  background-color: #ffaa00;
+}
+
+.ecran-terminal.pas-incalzire {
+  border-color: #ff5533;
+}
+
+.ecran-terminal.pas-incalzire .bara-umplere {
+  background-color: #ff5533;
+}
+
+.ecran-terminal.pas-extractie {
+  border-color: #00ccff;
+}
+
+.ecran-terminal.pas-extractie .bara-umplere {
+  background-color: #00ccff;
+}
+
+.ecran-terminal.gata {
+  border-color: #ffffff;
+  box-shadow:
+    inset 0 0 30px rgba(255, 255, 255, 0.2),
+    0 0 25px rgba(0, 255, 170, 0.5);
+}
+
+.ecran-terminal.gata .status-lumina {
+  animation: none;
+  opacity: 1;
+  background-color: #ffffff;
+}
+
+.in-lucru .coloana-formular {
+  opacity: 0.6;
+  pointer-events: none;
+}
